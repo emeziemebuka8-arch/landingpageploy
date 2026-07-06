@@ -192,7 +192,7 @@ export default function Home() {
             <span>•</span>
             <a href="#" className="hover:text-slate-900">Support</a>
           </div>
-          <p className="text-xs text-slate-400 mt-8">© 2024 Ploy Financial. All rights reserved.</p>
+          <p className="text-xs text-slate-400 mt-8">© 2026 Ploy Financial. All rights reserved.</p>
         </div>
       </motion.footer>
     </main>
